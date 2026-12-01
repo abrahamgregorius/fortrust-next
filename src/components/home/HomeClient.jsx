@@ -398,6 +398,13 @@ export default function HomeClient({ initialBanners = null }) {
                                 <div
                                     key={slide.id}
                                     className={`carousel-slide ${idx === currentSlide ? "active" : ""}`}
+                                    /* The banner's own picture, for the soft
+                                       blur the CSS draws beside it when the
+                                       screen is wider than the picture. */
+                                    style={{
+                                        "--slide-img": `url(${JSON.stringify(slide.img)})`,
+                                        "--slide-img-mobile": `url(${JSON.stringify(slide.mobileImg || slide.img)})`,
+                                    }}
                                 >
                                     {/* Real anchor instead of an img onClick:
                                        crawlable, keyboard-accessible, and

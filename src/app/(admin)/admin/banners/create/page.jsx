@@ -329,7 +329,7 @@ export default function CreateBannerPage() {
 
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
-              Mobile Banner Image (Mobile: 414x717, ~3:5 ratio, {'>'}100 DPI)
+              Mobile Banner Image (Mobile: 584x869, ~2:3 ratio, {'>'}100 DPI)
             </label>
             <div className="mt-2 flex justify-center px-6 pt-5 pb-6 border-2 border-gray-300 border-dashed rounded-md">
               <div className="space-y-1 text-center">

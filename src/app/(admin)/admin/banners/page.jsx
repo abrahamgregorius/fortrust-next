@@ -730,7 +730,7 @@ export default function Banners() {
 
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">
-                      Mobile Banner Image (Mobile: 414x717, ~3:5 ratio, {'>'}100 DPI)
+                      Mobile Banner Image (Mobile: 584x869, ~2:3 ratio, {'>'}100 DPI)
                     </label>
 
                     {/* Current Mobile Image Display */}

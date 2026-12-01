@@ -1977,7 +1977,14 @@ ul {
 .hero-carousel {
     position: relative;
     width: 100%;
-    height: 90vh; /* Tinggi carousel, bisa disesuaikan */
+    /* The slider has the banner's own shape (1920 x 1080 on a computer) and is
+       never taller than the screen under the navbar, so a banner is always
+       shown whole. It used to be 90% of the screen's height whatever the
+       picture, which cut the top and bottom off every banner, by a different
+       amount on every screen. */
+    aspect-ratio: 16 / 9;
+    max-height: calc(100vh - 87px);
+    max-height: calc(100svh - 87px);
     overflow: hidden;
     padding: 0; /* Menghapus padding default dari section */
 }
@@ -2025,8 +2032,22 @@ ul {
 .carousel-slide__link img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    /* The whole picture, never cropped. A picture of the recommended shape
+       fills the slider; where the screen is wider than the picture, the space
+       beside it shows a soft blur of the same picture (rule below). */
+    object-fit: contain;
     display: block;
+}
+
+/* The blurred copy behind the active banner. Only the active slide has it, so
+   the other slides' pictures are still loaded lazily; it is the same file the
+   banner itself uses, so nothing extra is downloaded. */
+.carousel-slide.active::before {
+    background-image: var(--slide-img);
+    background-size: cover;
+    background-position: center;
+    filter: blur(28px);
+    transform: scale(1.2);
 }
 
 .carousel-slide-text {
@@ -2153,7 +2174,13 @@ ul {
 /* Responsive untuk Carousel */
 @media (max-width: 768px) {
     .hero-carousel {
-        height: 80vh;
+        /* The phone picture's shape (584 x 869, 2:3) */
+        aspect-ratio: 2 / 3;
+        max-height: calc(100vh - 78px);
+        max-height: calc(100svh - 78px);
+    }
+    .carousel-slide.active::before {
+        background-image: var(--slide-img-mobile, var(--slide-img));
     }
     .slide-content h1 {
         font-size: 2.5rem;
