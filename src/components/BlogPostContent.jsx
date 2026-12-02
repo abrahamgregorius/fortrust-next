@@ -89,14 +89,14 @@ export default async function BlogPostContent({ slug, locale = "en", slugField =
 
     const slugPair = { idSlug: data.slug, enSlug: data.slug_en };
 
-    const canonicalUrl = `https://fortrust.edu/blog/${slug}`;
-    const hreflangId = `https://fortrust.edu/id/blog/${slug}`;
-    const hreflangEn = `https://fortrust.edu/blog/${slug}`;
+    const canonicalUrl = `https://fortrust.com/blog/${slug}`;
+    const hreflangId = `https://fortrust.com/id/blog/${slug}`;
+    const hreflangEn = `https://fortrust.com/blog/${slug}`;
     const articleSchema = {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": displayTitle,
-        "image": data.image_urls?.[0] || "https://fortrust.edu/logo-fortrust.png",
+        "image": data.image_urls?.[0] || "https://fortrust.com/logo-fortrust.png",
         "datePublished": data.created_at,
         "dateModified": data.updated_at || data.created_at,
         "author": {
@@ -108,7 +108,7 @@ export default async function BlogPostContent({ slug, locale = "en", slugField =
             "name": "FORTRUST Education Services",
             "logo": {
                 "@type": "ImageObject",
-                "url": "https://fortrust.edu/logo-fortrust.png"
+                "url": "https://fortrust.com/logo-fortrust.png"
             }
         },
         // The blogs table has no excerpt column — the page title is the

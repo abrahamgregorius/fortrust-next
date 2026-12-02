@@ -12,7 +12,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://fortrust.edu"),
+  metadataBase: new URL("https://fortrust.com"),
   title: {
     default: "Fortrust | Study Abroad, Simplified",
     template: "%s | Fortrust | Study Abroad, Simplified",
@@ -32,7 +32,7 @@ export const metadata = {
     type: "website",
     locale: "id_ID",
     alternateLocale: "en_US",
-    url: "https://fortrust.edu",
+    url: "https://fortrust.com",
     siteName: "FORTRUST Education Services",
     title: "FORTRUST Education Services — Agen Kuliah ke Luar Negeri",
     description: "Konsultan dan agensi pendidikan internasional sejak 1994. Apply, visa, akomodasi — semua kami urus. Anda tinggal berangkat.",
@@ -52,10 +52,10 @@ export const metadata = {
     images: ["/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://fortrust.edu",
+    canonical: "https://fortrust.com",
     languages: {
-      "en-US": "https://fortrust.edu/en",
-      "id-ID": "https://fortrust.edu/id",
+      "en-US": "https://fortrust.com/en",
+      "id-ID": "https://fortrust.com/id",
     },
   },
   robots: {
@@ -105,8 +105,8 @@ export default function RootLayout({ children }) {
               "@type": "Organization",
               "name": "FORTRUST Education Services",
               "description": "Lembaga konsultan dan agensi pendidikan internasional sejak 1994. Membantu siswa Indonesia apply university overseas — apply, visa, akomodasi. Anda tinggal berangkat.",
-              "url": "https://fortrust.edu",
-              "logo": "https://fortrust.edu/logo-fortrust.png",
+              "url": "https://fortrust.com",
+              "logo": "https://fortrust.com/logo-fortrust.png",
               "telephone": "+622112345678",
               "email": "info@fortrust.edu",
               "address": {

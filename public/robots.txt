@@ -40,4 +40,4 @@ User-agent: Bytespider
 Disallow: /
 
 # Sitemap
-Sitemap: https://fortrust.edu/sitemap.xml
+Sitemap: https://fortrust.com/sitemap.xml

@@ -1,6 +1,6 @@
 import { supabase } from "@/lib/supabaseClient";
 
-const BASE = "https://fortrust.edu";
+const BASE = "https://fortrust.com";
 
 // All public marketing routes, EN at the root and ID under /id.
 // Excludes /admin, /login, and other private routes (see robots.txt).

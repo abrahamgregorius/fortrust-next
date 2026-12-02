@@ -12,7 +12,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://fortrust.edu"),
+  metadataBase: new URL("https://fortrust.com"),
   title: {
     default: "Fortrust | Studi ke Luar Negeri, Disederhanakan",
     template: "%s | Fortrust | Studi ke Luar Negeri, Disederhanakan",
