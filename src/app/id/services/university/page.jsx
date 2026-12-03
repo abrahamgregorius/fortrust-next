@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { CheckCircle } from "lucide-react";
 
+export const metadata = {
+    title: "Penempatan Universitas",
+    description:
+        "Dari memilih jurusan yang tepat hingga menerima offer — kami membimbing Anda di setiap langkah menuju universitas impian.",
+    alternates: {
+        canonical: "/id/services/university",
+        languages: {
+            "en-US": "/services/university",
+            "id-ID": "/id/services/university",
+        },
+    },
+};
+
 export default function University() {
     return (
         <>

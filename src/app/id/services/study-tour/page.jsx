@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { CheckCircle } from "lucide-react";
 
+export const metadata = {
+    title: "Study Tour & Program Immersi",
+    description:
+        "Rasakan masa depan Anda sebelum berkomitmen — study tour dan program imersi kampus bersama konsultan pendidikan Fortrust.",
+    alternates: {
+        canonical: "/id/services/study-tour",
+        languages: {
+            "en-US": "/services/study-tour",
+            "id-ID": "/id/services/study-tour",
+        },
+    },
+};
+
 export default function StudyTour() {
     return (
         <>

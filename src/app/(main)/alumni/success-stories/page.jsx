@@ -5,6 +5,19 @@ import { supabase } from "@/lib/supabaseClient";
 // Force dynamic rendering to prevent static generation issues
 export const dynamic = 'force-dynamic';
 
+export const metadata = {
+    title: "Student Success Stories",
+    description:
+        "From dream to reality — hear from students and parents who successfully navigated their study abroad journey with Fortrust.",
+    alternates: {
+        canonical: "/alumni/success-stories",
+        languages: {
+            "en-US": "/alumni/success-stories",
+            "id-ID": "/id/alumni/success-stories",
+        },
+    },
+};
+
 export default async function SuccessStories() {
     const { data: testimonials, error } = await supabase
         .from("testimonials")

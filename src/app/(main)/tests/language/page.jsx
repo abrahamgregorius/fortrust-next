@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Language Test Guide",
+    description:
+        "Everything students need to know before taking their language tests — a complete guide from Fortrust education consultants.",
+    alternates: {
+        canonical: "/tests/language",
+        languages: {
+            "en-US": "/tests/language",
+            "id-ID": "/id/tests/language",
+        },
+    },
+};
+
 export default function Language() {
     return (
         <>

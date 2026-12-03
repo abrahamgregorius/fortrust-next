@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { MapPinned, School, Users2 } from "lucide-react";
 
+export const metadata = {
+    title: "About Us",
+    description:
+        "30 years of empowering global citizens. Since 1994, Fortrust helps students study abroad — from choosing the right university to visas and accommodation.",
+    alternates: {
+        canonical: "/about",
+        languages: {
+            "en-US": "/about",
+            "id-ID": "/id/about",
+        },
+    },
+};
+
 export default function About() {
     return (
         <>

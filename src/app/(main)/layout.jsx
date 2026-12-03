@@ -54,7 +54,7 @@ export const metadata = {
   alternates: {
     canonical: "https://fortrust.com",
     languages: {
-      "en-US": "https://fortrust.com/en",
+      "en-US": "https://fortrust.com/",
       "id-ID": "https://fortrust.com/id",
     },
   },

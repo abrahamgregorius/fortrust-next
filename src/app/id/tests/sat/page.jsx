@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "Panduan Lengkap Ujian SAT",
+    description:
+        "Semua yang perlu diketahui sebelum mengikuti ujian SAT — panduan lengkap dari konsultan pendidikan Fortrust.",
+    alternates: {
+        canonical: "/id/tests/sat",
+        languages: {
+            "en-US": "/tests/sat",
+            "id-ID": "/id/tests/sat",
+        },
+    },
+};
+
 export default function SAT() {
     return (
         <>

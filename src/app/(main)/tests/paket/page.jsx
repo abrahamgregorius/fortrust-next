@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Paket A, B & C Equivalency Programs",
+    description:
+        "Your pathway to formal education and a brighter future — Paket A, B, and C equivalency programs with Fortrust.",
+    alternates: {
+        canonical: "/tests/paket",
+        languages: {
+            "en-US": "/tests/paket",
+            "id-ID": "/id/tests/paket",
+        },
+    },
+};
+
 export default function Paket() {
     return (
         <>

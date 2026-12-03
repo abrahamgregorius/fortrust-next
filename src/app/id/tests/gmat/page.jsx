@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "Panduan Lengkap GMAT",
+    description:
+        "Semua yang perlu Anda ketahui sebelum mengikuti ujian GMAT — panduan lengkap dari konsultan pendidikan Fortrust.",
+    alternates: {
+        canonical: "/id/tests/gmat",
+        languages: {
+            "en-US": "/tests/gmat",
+            "id-ID": "/id/tests/gmat",
+        },
+    },
+};
+
 export default function GMAT() {
     return (
         <>

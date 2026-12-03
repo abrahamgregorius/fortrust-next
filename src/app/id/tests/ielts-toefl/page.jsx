@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "Panduan Lengkap IELTS dan TOEFL",
+    description:
+        "Semua yang perlu diketahui sebelum mengikuti ujian IELTS dan TOEFL — panduan lengkap dari konsultan pendidikan Fortrust.",
+    alternates: {
+        canonical: "/id/tests/ielts-toefl",
+        languages: {
+            "en-US": "/tests/ielts-toefl",
+            "id-ID": "/id/tests/ielts-toefl",
+        },
+    },
+};
+
 export default function IeltsToefl() {
     return (
         <>

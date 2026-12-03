@@ -15,6 +15,10 @@ const geistMono = Geist_Mono({
 export const metadata = {
     title: "Fortrust Admin",
     description: "Fortrust Admin Dashboard",
+    robots: {
+        index: false,
+        follow: false,
+    },
 };
 
 export default function RootLayout({ children }) {

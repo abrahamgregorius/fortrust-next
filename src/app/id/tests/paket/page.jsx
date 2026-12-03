@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Program Kesetaraan Paket A, B & C",
+    description:
+        "Jalur menuju pendidikan formal dan masa depan yang lebih cerah — program kesetaraan Paket A, B, dan C bersama Fortrust.",
+    alternates: {
+        canonical: "/id/tests/paket",
+        languages: {
+            "en-US": "/tests/paket",
+            "id-ID": "/id/tests/paket",
+        },
+    },
+};
+
 export default function Paket() {
     return (
         <>

@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Program Magang untuk Siswa SMA",
+    description:
+        "Masuki dunia profesional dan dapatkan keunggulan kompetitif bahkan sebelum mulai kuliah — program magang Fortrust untuk siswa SMA.",
+    alternates: {
+        canonical: "/id/services/internship",
+        languages: {
+            "en-US": "/services/internship",
+            "id-ID": "/id/services/internship",
+        },
+    },
+};
+
 export default function Internship() {
     return (
         <>

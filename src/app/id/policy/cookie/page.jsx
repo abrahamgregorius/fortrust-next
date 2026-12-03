@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Kebijakan Cookie",
+    description:
+        "Memahami bagaimana Fortrust menggunakan cookie untuk meningkatkan pengalaman Anda di situs kami.",
+    alternates: {
+        canonical: "/id/policy/cookie",
+        languages: {
+            "en-US": "/policy/cookie",
+            "id-ID": "/id/policy/cookie",
+        },
+    },
+};
+
 export default function Cookie() {
     return (
         <>

@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { Mail } from "lucide-react";
 
+export const metadata = {
+    title: "Contact Us",
+    description:
+        "We're here to help. Reach out via the form below or contact one of our Fortrust offices directly — free consultation for your study abroad plans.",
+    alternates: {
+        canonical: "/contact",
+        languages: {
+            "en-US": "/contact",
+            "id-ID": "/id/contact",
+        },
+    },
+};
+
 export default function Contact() {
     return (
         <>

@@ -25,6 +25,13 @@ export const metadata = {
     alternateLocale: "en_US",
     siteName: "FORTRUST Education Services",
   },
+  alternates: {
+    canonical: "https://fortrust.com/id",
+    languages: {
+      "en-US": "https://fortrust.com/",
+      "id-ID": "https://fortrust.com/id",
+    },
+  },
 };
 
 export default function IndonesianLayout({ children }) {

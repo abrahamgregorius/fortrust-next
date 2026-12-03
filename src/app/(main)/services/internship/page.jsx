@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Internship Programs for High School Students",
+    description:
+        "Step into the professional world and gain a competitive edge before you even start university — internship programs for high school students by Fortrust.",
+    alternates: {
+        canonical: "/services/internship",
+        languages: {
+            "en-US": "/services/internship",
+            "id-ID": "/id/services/internship",
+        },
+    },
+};
+
 export default function Internship() {
     return (
         <>

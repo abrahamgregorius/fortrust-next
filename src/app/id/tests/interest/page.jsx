@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Tes IQ, Minat & Bakat",
+    description:
+        "Langkah jelas untuk potensi maksimal — tes IQ, minat, dan bakat bersama Fortrust untuk menemukan jalur studi yang tepat.",
+    alternates: {
+        canonical: "/id/tests/interest",
+        languages: {
+            "en-US": "/tests/interest",
+            "id-ID": "/id/tests/interest",
+        },
+    },
+};
+
 export default function Interest() {
     return (
         <>

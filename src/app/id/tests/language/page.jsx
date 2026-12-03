@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Panduan Tes Bahasa",
+    description:
+        "Semua yang perlu diketahui sebelum mengikuti tes bahasa — panduan lengkap dari konsultan pendidikan Fortrust.",
+    alternates: {
+        canonical: "/id/tests/language",
+        languages: {
+            "en-US": "/tests/language",
+            "id-ID": "/id/tests/language",
+        },
+    },
+};
+
 export default function Language() {
     return (
         <>

@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "IELTS & TOEFL Preparation Guide",
+    description:
+        "Everything students need to know before taking the IELTS and TOEFL — a complete guide from Fortrust education consultants.",
+    alternates: {
+        canonical: "/tests/ielts-toefl",
+        languages: {
+            "en-US": "/tests/ielts-toefl",
+            "id-ID": "/id/tests/ielts-toefl",
+        },
+    },
+};
+
 export default function IeltsToefl() {
     return (
         <>

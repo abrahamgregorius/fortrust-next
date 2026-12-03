@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { MapPinned, School, Users2 } from "lucide-react";
 
+export const metadata = {
+    title: "Tentang Kami",
+    description:
+        "30 tahun memberdayakan warga global. Sejak 1994 Fortrust membantu siswa kuliah ke luar negeri — dari pemilihan universitas hingga visa dan akomodasi.",
+    alternates: {
+        canonical: "/id/about",
+        languages: {
+            "en-US": "/about",
+            "id-ID": "/id/about",
+        },
+    },
+};
+
 export default function About() {
     return (
         <>

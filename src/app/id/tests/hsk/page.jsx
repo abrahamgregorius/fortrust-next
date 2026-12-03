@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "Panduan Lengkap Ujian HSK",
+    description:
+        "Semua yang perlu kamu ketahui sebelum mengikuti ujian HSK — panduan lengkap dari konsultan pendidikan Fortrust.",
+    alternates: {
+        canonical: "/id/tests/hsk",
+        languages: {
+            "en-US": "/tests/hsk",
+            "id-ID": "/id/tests/hsk",
+        },
+    },
+};
+
 export default function HSK() {
     return (
         <>

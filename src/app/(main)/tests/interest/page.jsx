@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "IQ, Interest & Aptitude Test",
+    description:
+        "Clear steps for maximum potential — IQ, interest, and aptitude testing with Fortrust to find the study path that fits you.",
+    alternates: {
+        canonical: "/tests/interest",
+        languages: {
+            "en-US": "/tests/interest",
+            "id-ID": "/id/tests/interest",
+        },
+    },
+};
+
 export default function Interest() {
     return (
         <>

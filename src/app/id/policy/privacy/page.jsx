@@ -1,6 +1,19 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
+export const metadata = {
+    title: "Kebijakan Privasi",
+    description:
+        "Bagaimana Fortrust mengumpulkan, menggunakan, dan melindungi data pribadi Anda saat menggunakan layanan dan situs kami.",
+    alternates: {
+        canonical: "/id/policy/privacy",
+        languages: {
+            "en-US": "/policy/privacy",
+            "id-ID": "/id/policy/privacy",
+        },
+    },
+};
+
 export default function Privacy() {
     return (
         <>

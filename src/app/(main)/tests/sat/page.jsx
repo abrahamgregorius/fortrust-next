@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "SAT Preparation Guide",
+    description:
+        "Everything students need to know before taking the SAT — a complete guide from Fortrust education consultants.",
+    alternates: {
+        canonical: "/tests/sat",
+        languages: {
+            "en-US": "/tests/sat",
+            "id-ID": "/id/tests/sat",
+        },
+    },
+};
+
 export default function SAT() {
     return (
         <>

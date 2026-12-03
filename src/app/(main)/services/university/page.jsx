@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { CheckCircle, Info } from "lucide-react";
 
+export const metadata = {
+    title: "University Placement",
+    description:
+        "From choosing the right course to accepting your offer — Fortrust guides you every step of the way to your dream university.",
+    alternates: {
+        canonical: "/services/university",
+        languages: {
+            "en-US": "/services/university",
+            "id-ID": "/id/services/university",
+        },
+    },
+};
+
 export default function University() {
     return (
         <>

@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "HSK Preparation Guide",
+    description:
+        "Everything students need to know before taking the HSK — a complete guide from Fortrust education consultants.",
+    alternates: {
+        canonical: "/tests/hsk",
+        languages: {
+            "en-US": "/tests/hsk",
+            "id-ID": "/id/tests/hsk",
+        },
+    },
+};
+
 export default function HSK() {
     return (
         <>

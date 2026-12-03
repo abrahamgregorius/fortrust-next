@@ -2,6 +2,19 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Link from "next/link";
 
+export const metadata = {
+    title: "GMAT Preparation Guide",
+    description:
+        "Everything you need to know before taking the GMAT — a complete guide from Fortrust education consultants.",
+    alternates: {
+        canonical: "/tests/gmat",
+        languages: {
+            "en-US": "/tests/gmat",
+            "id-ID": "/id/tests/gmat",
+        },
+    },
+};
+
 export default function GMAT() {
     return (
         <>
