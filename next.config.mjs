@@ -1,5 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+    experimental: {
+        // The app uses multiple root layouts ((main), id, (admin)) with no
+        // top-level app/layout.jsx, so unmatched URLs have no layout to be
+        // composed into — this enables the app/global-not-found.jsx page.
+        globalNotFound: true,
+    },
     images: {
         // AVIF averages ~30% smaller than WebP; webp kept as fallback.
         formats: ["image/avif", "image/webp"],
