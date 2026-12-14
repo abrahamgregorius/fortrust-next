@@ -214,6 +214,22 @@ export default function CreateBlogPage() {
 
             if (insertError) throw insertError;
 
+            // Fire-and-forget IndexNow ping when a new post is created
+            // directly as PUBLISHED (Day-9 task). Never blocks the save.
+            if (blogPost.status === 'PUBLISHED') {
+                const enSlug = blogPost.slug_en || blogPost.slug;
+                const pingUrls = [];
+                if (enSlug) pingUrls.push(`https://fortrust.com/blog/${enSlug}`);
+                if (blogPost.slug) pingUrls.push(`https://fortrust.com/id/blog/${blogPost.slug}`);
+                if (pingUrls.length) {
+                    fetch('/api/indexnow', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ urls: pingUrls }),
+                    }).catch(() => {});
+                }
+            }
+
             setSubmissionStatus({ message: 'Blog post submitted successfully!', type: 'success' });
 
             setTimeout(() => {

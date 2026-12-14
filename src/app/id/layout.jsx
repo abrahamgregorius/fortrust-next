@@ -24,6 +24,18 @@ export const metadata = {
     locale: "id_ID",
     alternateLocale: "en_US",
     siteName: "FORTRUST Education Services",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "FORTRUST Education Services",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/og-image.jpg"],
   },
   alternates: {
     canonical: "https://fortrust.com/id",

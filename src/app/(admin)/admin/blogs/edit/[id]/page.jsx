@@ -226,6 +226,22 @@ export default function EditBlogPage({ params }) {
 
             if (updateError) throw updateError;
 
+            // Fire-and-forget IndexNow ping for freshly changed published
+            // posts (Day-9 task). Never blocks or fails the save.
+            if (formData.status === "PUBLISHED") {
+                const enSlug = formData.slug_en || formData.slug;
+                const pingUrls = [];
+                if (enSlug) pingUrls.push(`https://fortrust.com/blog/${enSlug}`);
+                if (formData.slug) pingUrls.push(`https://fortrust.com/id/blog/${formData.slug}`);
+                if (pingUrls.length) {
+                    fetch("/api/indexnow", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({ urls: pingUrls }),
+                    }).catch(() => {});
+                }
+            }
+
             setSubmissionStatus({ message: "Blog post updated successfully!", type: "success" });
 
             setTimeout(() => {
