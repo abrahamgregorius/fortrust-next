@@ -8,6 +8,7 @@ export const metadata = {
         canonical: "/destinations/singapore",
         languages: {
             "en-US": "/destinations/singapore",
+            "x-default": "/destinations/singapore",
             "id-ID": "/id/destinations/singapore",
         },
     },

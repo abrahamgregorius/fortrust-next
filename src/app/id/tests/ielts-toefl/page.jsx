@@ -10,6 +10,7 @@ export const metadata = {
         canonical: "/id/tests/ielts-toefl",
         languages: {
             "en-US": "/tests/ielts-toefl",
+            "x-default": "/tests/ielts-toefl",
             "id-ID": "/id/tests/ielts-toefl",
         },
     },

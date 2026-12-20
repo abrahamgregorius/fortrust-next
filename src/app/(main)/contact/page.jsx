@@ -10,6 +10,7 @@ export const metadata = {
         canonical: "/contact",
         languages: {
             "en-US": "/contact",
+            "x-default": "/contact",
             "id-ID": "/id/contact",
         },
     },

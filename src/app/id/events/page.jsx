@@ -16,6 +16,7 @@ export const metadata = {
         canonical: "/id/events",
         languages: {
             "en-US": "/events",
+            "x-default": "/events",
             "id-ID": "/id/events",
         },
     },

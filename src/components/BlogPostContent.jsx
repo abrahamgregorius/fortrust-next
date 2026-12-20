@@ -1,6 +1,7 @@
 import Footer from "@/components/Footer"
 import Navbar from "@/components/Navbar"
 import { supabase } from "@/lib/supabaseClient"
+import { notFound } from "next/navigation"
 import Link from "next/link"
 import BlogViewTracker from "@/components/BlogViewTracker"
 
@@ -12,26 +13,16 @@ export default async function BlogPostContent({ slug, locale = "en", slugField =
     const { data, error } = await supabase
         .from("blogs")
         .select("*")
-        .eq(slugField, slug)
+        // Match the intended slug field first, but also accept the other
+        // language's slug so legacy/mistyped links resolve to the article.
+        .or(`slug.eq.${slug},slug_en.eq.${slug}`)
         .eq("status", "PUBLISHED")
         .single();
 
     if (error || !data) {
-        return (
-            <>
-                <Navbar />
-                <main>
-                    <section className="page-header">
-                        <div className="container">
-                            <h1>Blog Post Not Found</h1>
-                            <p>The blog post you&apos;re looking for doesn&apos;t exist.</p>
-                            <Link href={`/${locale === "id" ? "id/blog" : "blog"}`}>Back to Blog</Link>
-                        </div>
-                    </section>
-                </main>
-                <Footer />
-            </>
-        );
+        // Real 404 (not a 200 "not found" page): soft-404s get indexed as
+        // duplicate content and drag the whole section down.
+        notFound();
     }
 
     const displayTitle = locale === "id" ? data.title : (data.title_en || data.title);

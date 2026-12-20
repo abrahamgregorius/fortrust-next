@@ -9,6 +9,7 @@ export const metadata = {
         canonical: "/services/internship",
         languages: {
             "en-US": "/services/internship",
+            "x-default": "/services/internship",
             "id-ID": "/id/services/internship",
         },
     },

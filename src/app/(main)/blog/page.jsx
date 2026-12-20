@@ -8,6 +8,7 @@ export const metadata = {
         canonical: "/blog",
         languages: {
             "en-US": "/blog",
+            "x-default": "/blog",
             "id-ID": "/id/blog",
         },
     },

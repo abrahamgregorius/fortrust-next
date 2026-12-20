@@ -9,6 +9,7 @@ export const metadata = {
         canonical: "/tests/standardized",
         languages: {
             "en-US": "/tests/standardized",
+            "x-default": "/tests/standardized",
             "id-ID": "/id/tests/standardized",
         },
     },

@@ -18,7 +18,8 @@ export async function generateMetadata({ params }) {
             .select(
                 "title, title_en, slug, slug_en, content, content_en, image_urls, created_at, updated_at"
             )
-            .eq("slug", slug)
+            // Accept either URL form so legacy/mistyped links still resolve.
+            .or(`slug.eq.${slug},slug_en.eq.${slug}`)
             .eq("status", "PUBLISHED")
             .single();
 
@@ -39,6 +40,7 @@ export async function generateMetadata({ params }) {
                 languages: {
                     "en-US": `/blog/${data.slug_en || data.slug}`,
                     "id-ID": `/id/blog/${data.slug}`,
+                    "x-default": `/blog/${data.slug_en || data.slug}`,
                 },
             },
             openGraph: {

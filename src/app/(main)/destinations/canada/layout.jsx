@@ -8,6 +8,7 @@ export const metadata = {
         canonical: "/destinations/canada",
         languages: {
             "en-US": "/destinations/canada",
+            "x-default": "/destinations/canada",
             "id-ID": "/id/destinations/canada",
         },
     },

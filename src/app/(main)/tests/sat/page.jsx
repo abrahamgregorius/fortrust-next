@@ -10,6 +10,7 @@ export const metadata = {
         canonical: "/tests/sat",
         languages: {
             "en-US": "/tests/sat",
+            "x-default": "/tests/sat",
             "id-ID": "/id/tests/sat",
         },
     },

@@ -10,6 +10,7 @@ export const metadata = {
         canonical: "/id/tests/gmat",
         languages: {
             "en-US": "/tests/gmat",
+            "x-default": "/tests/gmat",
             "id-ID": "/id/tests/gmat",
         },
     },

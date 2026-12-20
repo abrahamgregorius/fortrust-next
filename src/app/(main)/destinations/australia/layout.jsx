@@ -8,6 +8,7 @@ export const metadata = {
         canonical: "/destinations/australia",
         languages: {
             "en-US": "/destinations/australia",
+            "x-default": "/destinations/australia",
             "id-ID": "/id/destinations/australia",
         },
     },

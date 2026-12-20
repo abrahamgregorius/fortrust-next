@@ -9,6 +9,7 @@ export const metadata = {
         canonical: "/id/policy/cookie",
         languages: {
             "en-US": "/policy/cookie",
+            "x-default": "/policy/cookie",
             "id-ID": "/id/policy/cookie",
         },
     },

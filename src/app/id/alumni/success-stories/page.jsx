@@ -13,6 +13,7 @@ export const metadata = {
         canonical: "/id/alumni/success-stories",
         languages: {
             "en-US": "/alumni/success-stories",
+            "x-default": "/alumni/success-stories",
             "id-ID": "/id/alumni/success-stories",
         },
     },

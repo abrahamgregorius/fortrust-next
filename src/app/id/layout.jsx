@@ -41,6 +41,7 @@ export const metadata = {
     canonical: "https://fortrust.com/id",
     languages: {
       "en-US": "https://fortrust.com/",
+      "x-default": "https://fortrust.com/",
       "id-ID": "https://fortrust.com/id",
     },
   },

@@ -10,6 +10,7 @@ export const metadata = {
         canonical: "/services/university",
         languages: {
             "en-US": "/services/university",
+            "x-default": "/services/university",
             "id-ID": "/id/services/university",
         },
     },

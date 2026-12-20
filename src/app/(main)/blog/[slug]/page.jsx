@@ -18,7 +18,9 @@ export async function generateMetadata({ params }) {
             .select(
                 "title, title_en, slug, slug_en, content, content_en, image_urls, created_at, updated_at"
             )
-            .eq("slug_en", slug)
+            // Accept either URL form: the EN slug (sitemap/links use it) or
+            // the ID slug (legacy links) — both resolve to the same article.
+            .or(`slug_en.eq.${slug},slug.eq.${slug}`)
             .eq("status", "PUBLISHED")
             .single();
 
@@ -35,10 +37,11 @@ export async function generateMetadata({ params }) {
             title,
             description,
             alternates: {
-                canonical: `/blog/${data.slug_en || slug}`,
+                canonical: `/blog/${data.slug_en || data.slug}`,
                 languages: {
                     "en-US": `/blog/${data.slug_en || data.slug}`,
                     "id-ID": `/id/blog/${data.slug}`,
+                    "x-default": `/blog/${data.slug_en || data.slug}`,
                 },
             },
             openGraph: {

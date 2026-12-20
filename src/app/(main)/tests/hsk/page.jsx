@@ -10,6 +10,7 @@ export const metadata = {
         canonical: "/tests/hsk",
         languages: {
             "en-US": "/tests/hsk",
+            "x-default": "/tests/hsk",
             "id-ID": "/id/tests/hsk",
         },
     },
