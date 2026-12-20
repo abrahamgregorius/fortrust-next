@@ -1,5 +1,6 @@
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import ContactForm from "@/components/ContactForm";
 import { Mail } from "lucide-react";
 
 export const metadata = {
@@ -24,69 +25,17 @@ export default function Contact() {
             <main>
                 <section className="page-header">
                     <div className="container">
-                        <h1>Get in Touch</h1>
+                        <h1>Hubungi Kami</h1>
                         <p>
-                            We're here to help. Reach out to us via the form below,
-                            or contact one of our offices directly.
+                            Kami siap membantu. Hubungi kami melalui formulir di bawah,
+                            atau kunjungi salah satu kantor kami langsung.
                         </p>
                     </div>
                 </section>
 
                 <section className="contact-section">
                     <div className="container contact-section__container">
-                        <div className="contact-form-wrapper">
-                            <h3>Send us a Message</h3>
-                            <form className="contact-form">
-                                <div className="form-group">
-                                    <label htmlFor="name">Full Name</label>
-                                    <input type="text" id="name" required />
-                                </div>
-                                <div className="form-row">
-                                    <div className="form-group">
-                                        <label htmlFor="email">Email Address</label>
-                                        <input type="email" id="email" required />
-                                    </div>
-                                    <div className="form-group">
-                                        <label htmlFor="phone">Phone Number</label>
-                                        <input type="phone" id="phone" required />
-                                    </div>
-                                </div>
-                                <div className="form-row">
-                                    <div className="form-group">
-                                        <label htmlFor="city">Kota Tinggal</label>
-                                        <input type="text" id="city" required />
-                                    </div>
-                                    <div className="form-group">
-                                        <label htmlFor="branch">Cabang Terdekat</label>
-                                        <select id="branch" required>
-                                            <option value="">Pilih Cabang</option>
-                                            <option value="central-jakarta">Jakarta Pusat</option>
-                                            <option value="west-jakarta">Jakarta Barat</option>
-                                            <option value="gading-serpong">Gading Serpong</option>
-                                            <option value="palembang">Palembang</option>
-                                            <option value="semarang">Semarang</option>
-                                            <option value="jogjakarta">Jogjakarta</option>
-                                            <option value="surabaya">Surabaya</option>
-                                        </select>
-                                    </div>
-                                </div>
-                                <div className="form-group">
-                                    <label htmlFor="school">Asal Sekolah/Universitas</label>
-                                    <input type="text" id="school" placeholder="contoh: SMA Negeri 1 Jakarta" required />
-                                </div>
-                                <div className="form-group">
-                                    <label htmlFor="message">Your Message</label>
-                                    <textarea
-                                        id="message"
-                                        rows="5"
-                                        required
-                                    ></textarea>
-                                </div>
-                                <button type="submit" className="btn btn--primary">
-                                    Submit
-                                </button>
-                            </form>
-                        </div>
+                        <ContactForm locale="id" />
                         <div className="contact-details-wrapper">
                             <h3>Contact Information</h3>
                             <div className="contact-info-item">

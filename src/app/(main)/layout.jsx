@@ -70,9 +70,6 @@ export const metadata = {
       "max-snippet": -1,
     },
   },
-  verification: {
-    google: "G-TJ13MS774N",
-  },
 };
 
 export default function RootLayout({ children }) {

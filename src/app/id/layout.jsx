@@ -56,6 +56,19 @@ export default function IndonesianLayout({ children }) {
       <head>
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        {/* Google tag (gtag.js) — GA4 was only wired in the EN layout, so
+            every /id page (including the ID consultation form) went untracked. */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-TJ13MS774N"></script>
+        <script
+            dangerouslySetInnerHTML={{
+                __html: `
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-TJ13MS774N');
+          `,
+            }}
+        />
         {/* Title + description come from the metadata export above — a
             hardcoded <title> here would duplicate (and shadow) the
             per-page titles from the metadata system. */}
